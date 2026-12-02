@@ -37,3 +37,12 @@ Patient_001.nii.gz  Patient_002.nii.gz
 brats_subset/t1c/
 Patient_001.nii.gz  Patient_002.nii.gz 
 ```
+
+## Citation
+```
+@article{diana2026caps,
+  title={CAPS: Clinically-Verifiable Anatomy-Prioritized Synthesis for Missing MRI Imputation in Brain Tumor Segmentation},
+  author={Diana-Albelda, Cecilia and Longuefosse, Arthur and Campos, Mario Rub{\'e}n Paz and Garc{\'\i}a-Mart{\'\i}n, {\'A}lvaro and Bescos, Jesus},
+  journal={arXiv preprint arXiv:2610.28179},
+  year={2026}}
+```
